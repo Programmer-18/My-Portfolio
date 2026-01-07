@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 6.8px;
+            padding: 5.5px;
+            background-color: darkturquoise;
+            text-align: center;
+        }
+
+        .navbar {
+            background-color: rgb(133, 39, 133);
+            padding: 10px 20px;
+            border: 4px solid rgb(69, 4, 82);
+            text-align: center;
+            justify-content: space-between;
+            background-size: cover;
+            background-blend-mode: hard-light;
+            text-align: center;
+            display: flex;
+            position: sticky;
+        }
+
+        .navlist {
+            margin: 0;
+            padding: 0;
+            display: flex;
+        }
+
+        .navlist li {
+            margin-right: 20px;
+            font-size: 28px;
+        }
+
+        .navlist li a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            padding: 12px 16px;
+            font-size: 24px;
+            transition: 0.3s ease-in-out;
+        }
+
+        .navlist li a:hover {
+            background-color: purple;
+            border-radius: 4px;
+        }
+
+        .nav-Right {
+            display: flex;
+            align-items: right;
+        }
+    </style>
+
+</head>
+
+<body>
+    <nav class="navbar">
+        <ul class="navlist">
+
+            <li><a href="MyPortfolio.Html">Home</a></li>
+            <li><a href="Portfolio.About.html">About us</a></li>
+        </ul>
+    </nav>
+
+    <div style="background-color: aliceblue; text-align: left; font-family: Arial, sans-serif; font-size: 24px;
+    padding: 20px; margin-top: 20px; border-radius: 8px solid indigo;">
+
+        <h1>Contact Us</h1>
+        <p>If you have any questions, feel free to reach out!</p>
+        <form>
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name"><br><br>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email"><br><br>
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="4" cols="50"></textarea><br><br>
+            <input type="submit" value="Submit">
+        </form>
+        <p>Contact me on my email: Ihaan_ibrarahmed@gmail.com for business inquiries.</p>
+        <p>Contact No: for more information or quaries<br>
+            Phone: +8801700000000</p>
+    </div>
+</body>
+
+</html>
